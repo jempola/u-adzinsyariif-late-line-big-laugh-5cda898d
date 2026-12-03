@@ -11,14 +11,24 @@ surprise and punch).
 
 ## The entry
 
-> I left the house at 8, arrived at 9, and the hour in between is under NDA.
+> My commute takes 20 minutes. Today it took 80. The extra hour is under NDA.
 
 ## How it works
 
 `main.ts` (Node 22, no dependencies) writes that one line to
-`/output/entry.txt` — 74 UTF-8 characters, no trailing newline, inside the
+`/output/entry.txt` — 75 UTF-8 characters, no trailing newline, inside the
 competition's 1–140 character gate. Fully deterministic: same line on every
-run, no randomness, no clock, no network, no input files.
+run, no randomness, no clock, no network, no input files. The program also
+self-checks the gate at runtime and refuses to write an out-of-gate line.
+
+## Why this line (revised 2026-12-03)
+
+The first version — "I left the house at 8, arrived at 9, and the hour in
+between is under NDA." — had a soft setup: a one-hour commute is plausible,
+so the line never actually established lateness and the twist floated. The
+revision pins the lateness down first (a 20-minute commute taking 80), so
+the NDA twist now lands on an hour that is unambiguously missing. Same
+punchline, sharper setup.
 
 ## Why this line
 
